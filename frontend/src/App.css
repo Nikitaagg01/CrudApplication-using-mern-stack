@@ -1,0 +1,108 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#0f172a,#020617);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#e5e7eb;
+}
+
+.app{
+  background:#020617;
+  width:420px;
+  padding:25px;
+  border-radius:14px;
+  box-shadow:0 10px 40px rgba(0,0,0,0.6);
+}
+
+.app h2{
+  text-align:center;
+  margin-bottom:20px;
+  font-size:1.8rem;
+  color:#38bdf8;
+}
+
+.form{
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  margin-bottom:25px;
+}
+
+.form input{
+  padding:10px 12px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  background:#020617;
+  color:#e5e7eb;
+  border:1px solid #1e293b;
+  font-size:0.95rem; 
+}
+
+.form input:focus{
+  border-color:#38bdf8;
+}
+.add-btn {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #38bdf8;
+  color: #020617;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #0ea5e9;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Single card */
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  padding: 12px;
+  border-radius: 10px;
+  display: flex;
+   justify-content: space-between;
+  align-items: center;
+}
+
+/* Student info */
+.card p {
+  font-size: 0.9rem;
+  color: #e5e7eb;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.delete-btn {
+  background: #ef4444;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.delete-btn:hover {
+  background: #dc2626;
+}
